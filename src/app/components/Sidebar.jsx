@@ -21,7 +21,7 @@ const navItems = [
   { id: "settings", label: "Settings", icon: <Settings size={18} /> },
 ];
 
-export function Sidebar({ activePage, onNavigate }) {
+export function Sidebar({ activePage, onNavigate, onLogout }) {
   return (
     <aside className="w-52 min-h-screen bg-white flex flex-col shadow-sm">
       {/* Logo */}
@@ -66,6 +66,7 @@ export function Sidebar({ activePage, onNavigate }) {
       {/* Logout */}
       <div className="px-3 pb-6">
         <button
+          onClick={onLogout}
           className="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-gray-500 hover:bg-gray-50 hover:text-gray-700 transition-colors text-left"
           style={{ fontSize: "14px" }}
         >
